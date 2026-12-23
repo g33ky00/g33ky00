@@ -25,6 +25,10 @@ A mix of public and private projects. On the public side: Pollinations SDKs, web
 - 🧪 **AI research & experiments** — LLM orchestration, MCP servers, agent workflows, prompt engineering (Python, TypeScript)
 - 📦 **Products & SaaS** — small web apps and internal tools (TypeScript, React, Cloudflare Workers)
 
+- 🧠 **Agentic reasoning loops** — autonomous thinking cycles and decision trees for AI agents (Python, TypeScript)
+- 🛡️ **Protection & guardrails** — safety layers, validation and policy enforcement for AI systems (TypeScript, Python)
+- 🔗 **Core sync agents** — orchestration and state synchronization across distributed agents (TypeScript, Go)
+
 ## 🧰 Stack
 
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178c6?logo=typescript&logoColor=white)
