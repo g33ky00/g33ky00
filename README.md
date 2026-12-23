@@ -7,6 +7,12 @@ Based in France 🇫🇷. Always building, always learning, always shipping.
 
 ---
 
+## 🌸 About Pollinations
+
+[Pollinations](https://pollinations.ai) is an open-source generative AI platform — text, image, video, audio and 3D, accessible via a simple API. I'm a proud member of its community: I contribute code, SDKs, plugins and tooling so more people can build with generative AI. If you're curious, come say hi and explore the platform.
+
+---
+
 ## 🌸 Pollinations — what I work on
 
 Member of the [Pollinations](https://github.com/pollinations) community. I contribute to the open-source Gen-AI platform and its ecosystem:
@@ -27,12 +33,6 @@ A mix of public and private projects. On the public side: Pollinations SDKs, web
 - 🧠 **Agentic reasoning loops** — autonomous thinking cycles and decision trees for AI agents (Python, TypeScript)
 - 🛡️ **Protection & guardrails** — safety layers, validation and policy enforcement for AI systems (TypeScript, Python)
 - 🔗 **Core sync agents** — orchestration and state synchronization across distributed agents (TypeScript, Go)
-
----
-
-## 🌸 About Pollinations
-
-[Pollinations](https://pollinations.ai) is an open-source generative AI platform — text, image, video, audio and 3D, accessible via a simple API. I'm a proud member of its community: I contribute code, SDKs, plugins and tooling so more people can build with generative AI. If you're curious, come say hi and explore the platform.
 
 ## 🧰 Stack
 
