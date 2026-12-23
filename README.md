@@ -1,26 +1,25 @@
 # Hi, I'm g33ky 👋
 
 **Author & active contributor to the [Pollinations](https://pollinations.ai) community.**  
-I build tools, SDKs, and integrations around generative AI — text, image, video, audio, and 3D. Based in France 🇫🇷.
+I build SDKs, orchestration layers, and developer tooling around generative AI — text, image, video, audio, and 3D. Based in France 🇫🇷.
 
 ---
 
-## 🌸 Pollinations & Public Work
+## 🌸 Open-Source & Ecosystem Integration
 
-I contribute to the open-source Gen-AI platform [Pollinations](https://pollinations.ai) and its ecosystem, making it easier to integrate generative AI across different environments:
+I contribute to the [Pollinations](https://pollinations.ai) open-source Gen-AI platform and maintain the tooling that bridges raw model APIs with real production environments:
 
-- **Core** — [pollinations](https://github.com/pollinations/pollinations) (open-source Gen-AI platform & API)
-- **SDKs & plugins** — [Unity](#), [Godot 4](#), [Roblox (Luau)](#), [Obsidian](#), [Figma](#)
-- **Web tools** — [Descriptly](#) (AI alt-text for PRs), [Stego-Scope](#) (forensic image analysis), [Tiny Fighter Arena](#)
-- **Extensions & experiments** — [stretchtext](#) and other small utilities
+- **Core platform** — contributing to API design, routing, and developer experience for multi-modal inference
+- **Cross-engine SDKs & plugins** — native integrations for game engines (`Unity`, `Godot 4`, `Roblox/Luau`) and creative/knowledge workspaces (`Figma`, `Obsidian`), abstracting auth, async streaming, and asset pipelines
+- **Dev & analysis utilities** — automated PR accessibility/alt-text generation, browser extensions for UI/text manipulation, and forensic image analysis tooling for AI-generated media
 
-## 🛠️ Currently building (Private R&D)
+## 🛠️ Private R&D & Systems Architecture
 
-A mix of internal tooling, infrastructure, and agent experiments — no names, just the work:
+Outside public repos, I focus on the infrastructure required to move LLMs and multi-modal models from demos to reliable, autonomous systems:
 
-- **Agentic systems & orchestration** — autonomous reasoning loops, MCP servers, and distributed state sync (`Go`, `TypeScript`, `Python`)
-- **Guardrails & validation** — safety layers, policy enforcement, and I/O validation for AI pipelines (`TypeScript`, `Python`)
-- **Automation & tooling** — cron-driven reporters, Telegram bots, CI helpers, and small SaaS apps (`TypeScript`, `React`, `Cloudflare Workers`, `PowerShell`)
+- **Agentic reasoning & orchestration** — autonomous decision loops, tool-calling pipelines, custom `MCP` (Model Context Protocol) servers, and distributed state synchronization across multi-agent architectures (`Go`, `TypeScript`, `Python`)
+- **AI guardrails & reliability** — deterministic validation layers, policy enforcement, schema checks, and runtime safety filters to keep non-deterministic model outputs predictable in production (`TypeScript`, `Python`)
+- **Automation & edge infrastructure** — event-driven bots (`Telegram`), cron-based reporting pipelines, CI/CD helpers, and lightweight SaaS apps deployed at the edge (`React`, `Cloudflare Workers`, `PowerShell`)
 
 ## 🧰 Stack
 
