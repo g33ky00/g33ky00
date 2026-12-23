@@ -15,7 +15,7 @@ Based in France 🇫🇷. Always building, always learning, always shipping.
 
 ## 🌸 Pollinations — what I work on
 
-Member of the [Pollinations](https://github.com/pollinations) community. I contribute to the open-source Gen-AI platform and its ecosystem:
+I contribute to the open-source Gen-AI platform and its ecosystem:
 
 - **pollinations** — the core open-source Gen-AI platform
 - **SDKs & plugins** — Unity, Godot 4, Roblox (Luau), Obsidian, Figma
