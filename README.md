@@ -1,43 +1,32 @@
 # Hi, I'm g33ky 👋
 
-**Author & active contributor to the Pollinations community.**
-
-I build tools, SDKs and integrations around generative AI — text, image, video, audio and 3D.
-Based in France 🇫🇷. Always building, always learning, always shipping.
+**Author & active contributor to the [Pollinations](https://pollinations.ai) community.**  
+I build tools, SDKs, and integrations around generative AI — text, image, video, audio, and 3D. Based in France 🇫🇷.
 
 ---
 
-## 🌸 About Pollinations
+## 🌸 Pollinations & Public Work
 
-[Pollinations](https://pollinations.ai) is an open-source generative AI platform — text, image, video, audio and 3D, accessible via a simple API. I'm a proud member of its community: I contribute code, SDKs, plugins and tooling so more people can build with generative AI. If you're curious, come say hi and explore the platform.
+I contribute to the open-source Gen-AI platform [Pollinations](https://pollinations.ai) and its ecosystem, making it easier to integrate generative AI across different environments:
 
----
+- **Core** — [pollinations](https://github.com/pollinations/pollinations) (open-source Gen-AI platform & API)
+- **SDKs & plugins** — [Unity](#), [Godot 4](#), [Roblox (Luau)](#), [Obsidian](#), [Figma](#)
+- **Web tools** — [Descriptly](#) (AI alt-text for PRs), [Stego-Scope](#) (forensic image analysis), [Tiny Fighter Arena](#)
+- **Extensions & experiments** — [stretchtext](#) and other small utilities
 
-## 🌸 Pollinations — what I work on
+## 🛠️ Currently building (Private R&D)
 
-I contribute to the open-source Gen-AI platform and its ecosystem:
+A mix of internal tooling, infrastructure, and agent experiments — no names, just the work:
 
-- **pollinations** — the core open-source Gen-AI platform
-- **SDKs & plugins** — Unity, Godot 4, Roblox (Luau), Obsidian, Figma
-- **Web tools** — Descriptly (AI alt-text for PRs), Tiny Fighter Arena, Stego-Scope (forensic image analysis)
-- **Browser extensions & small experiments** — stretchtext, and more
-
-## 🛠️ Currently building
-
-A mix of public and private projects. On the public side: Pollinations SDKs, web tools and automation. On the private side (no names, just vibes):
-
-- 🤖 **Automation & bots** — agents, cron-driven reporters, Telegram bots, CI helpers (TypeScript, Python, PowerShell)
-- 🧪 **AI research & experiments** — LLM orchestration, MCP servers, agent workflows, prompt engineering (Python, TypeScript)
-- 📦 **Products & SaaS** — small web apps and internal tools (TypeScript, React, Cloudflare Workers)
-
-- 🧠 **Agentic reasoning loops** — autonomous thinking cycles and decision trees for AI agents (Python, TypeScript)
-- 🛡️ **Protection & guardrails** — safety layers, validation and policy enforcement for AI systems (TypeScript, Python)
-- 🔗 **Core sync agents** — orchestration and state synchronization across distributed agents (TypeScript, Go)
+- **Agentic systems & orchestration** — autonomous reasoning loops, MCP servers, and distributed state sync (`Go`, `TypeScript`, `Python`)
+- **Guardrails & validation** — safety layers, policy enforcement, and I/O validation for AI pipelines (`TypeScript`, `Python`)
+- **Automation & tooling** — cron-driven reporters, Telegram bots, CI helpers, and small SaaS apps (`TypeScript`, `React`, `Cloudflare Workers`, `PowerShell`)
 
 ## 🧰 Stack
 
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178c6?logo=typescript&logoColor=white)
 ![Python](https://img.shields.io/badge/-Python-3776ab?logo=python&logoColor=white)
+![Go](https://img.shields.io/badge/-Go-00add8?logo=go&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/-PowerShell-5391fe?logo=powershell&logoColor=white)
 ![React](https://img.shields.io/badge/-React-61dafb?logo=react&logoColor=black)
 ![Cloudflare](https://img.shields.io/badge/-Cloudflare-f38020?logo=cloudflare&logoColor=white)
@@ -49,12 +38,7 @@ A mix of public and private projects. On the public side: Pollinations SDKs, web
 
 ![g33ky00's GitHub stats](https://github-readme-stats.vercel.app/api?username=g33ky00&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=g33ky00&layout=compact&theme=tokyonight&hide_border=true&count_private=true)
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=g33ky00&theme=tokyonight&hide_border=true)
 
 ## 📫 Reach me
 
 - Telegram: [@g33ky00](https://t.me/g33ky00)
-
----
-
-*Author & contributor. Building in public. 🚀*
